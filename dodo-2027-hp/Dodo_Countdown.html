@@ -1,0 +1,71 @@
+<!DOCTYPE html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>도도 HP · 새해 카운터</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.55 "Malgun Gothic",sans-serif;color:#fff9fc;background:#1b141d}main{max-width:1020px;padding:22px;margin:auto}header,.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}h1{font-size:24px;margin:0}time,strong{font-variant-numeric:tabular-nums;color:#ffbdd3}p{margin:8px 0 14px;color:#eddfe8}button,select{font:inherit;font-weight:bold;border:1px solid #775468;background:#392835;color:white;cursor:pointer;padding:10px 16px;border-radius:10px}button:hover{border-color:#ffa1bd}#live{background:#ffb3ca;color:#371323;border-color:#ffb3ca}.row{justify-content:flex-start}#status{margin-top:14px;font-size:17px;min-height:26px;color:#ffcbdd}#stage{background:repeating-conic-gradient(#47404e 0 25%,#403948 0 50%) 0/32px 32px;aspect-ratio:16/9;overflow:hidden;border-radius:12px;position:relative}textarea{width:100%;height:110px;background:#271e29;border:1px solid #74536a;color:#fff;border-radius:8px;font:13px/1.55 monospace;padding:10px;display:block;margin:10px 0}small{display:block;color:#cabdc8;margin:7px 0}summary{cursor:pointer;margin:8px 0}#stage .item_goal_customstyle{margin:0}#stage .goal_bar_area{box-sizing:border-box}
+</style><style id="preview"></style><main>
+<header><h1>도도 HP · 새해 카운터</h1><time id="now"></time></header>
+<p>팝캐스터 위젯의 기존 CSS를 전부 지우고 아래에서 복사한 코드로 교체해 주세요.</p>
+<div class="row"><button id="trial">10초 테스트 CSS 복사</button><button id="live">실전 CSS 복사</button><select id="lead" aria-label="적용 준비 시간"><option value="20">20초 뒤 적용</option><option value="40">40초 뒤 적용</option><option value="60">60초 뒤 적용</option><option value="0">붙여넣는 즉시 적용</option></select></div>
+<div id="status" role="status">테스트를 누르면 미리보기에서도 10초 후 환호 장면으로 바뀝니다.</div>
+<small id="note">실전은 2027년 1월 1일 0시(한국 시간)를 기준으로 계산합니다. 위젯을 다시 켜거나 새로고침하면 실전 CSS를 다시 복사해 주세요.</small>
+<details id="code"><summary>전체 CSS 보기 · 직접 복사</summary><textarea id="out" readonly spellcheck="false" aria-label="전체 CSS"></textarea></details>
+<div id="stage"><div class="item_goal_customstyle"><div class="goal_bar_area"><div class="goal_box"><div class="goal_bar"><div class="goal_inner" style="width:63%"></div><div class="goal_textin">3,737개 (37%)</div></div></div></div></div></div>
+<small>체크무늬는 투명 영역이고 후원 수치는 예시입니다. 위젯의 실제 수치는 팝캐스터에서 표시합니다.</small>
+</main><script>
+const base="/* 도도 대기화면 전체 교체용. 배경은 왼쪽 아래 73%, 카운터와 게이지의 가로폭은 동일 */\n.item_goal_customstyle{\n position:relative!important;display:block!important;isolation:isolate!important;\n width:100%!important;height:auto!important;aspect-ratio:16/9!important;\n min-height:0!important;max-height:none!important;box-sizing:border-box!important;\n margin:0!important;padding:0!important;border:0!important;overflow:hidden!important;\n opacity:1!important;visibility:visible!important;box-shadow:none!important;\n background:transparent url(\"https://raw.githubusercontent.com/yunrang2/upload/master/%EB%8F%84%EB%8F%84%EB%8B%98%20%EB%8C%80%EA%B8%B0%ED%99%94%EB%A9%B4-%EC%82%AC%EB%9E%91.webp\") left bottom/73% auto no-repeat!important;\n}\n.item_goal_customstyle .goal_circle_area,.item_goal_customstyle .goal_start,\n.item_goal_customstyle .goal_end,.item_goal_customstyle .goal_text,\n.item_goal_customstyle .goal_bar_area::after,.item_goal_customstyle .goal_bar::after{\n display:none!important\n}\n/* 목표치 수치와 진행률은 팝캐스터가 넣은 값 그대로 사용 */\n.item_goal_customstyle .goal_bar_area,\n.item_goal_customstyle .goal_bar_area :is(.goal_box,.goal_bar,.goal_textin){\n position:absolute!important;display:block!important;opacity:1!important;visibility:visible!important;\n left:0!important;right:auto!important;bottom:0!important;top:auto!important;\n width:100%!important;height:25px!important;min-width:0!important;max-width:100%!important;\n min-height:0!important;max-height:none!important;margin:0!important;padding:0!important;\n border:none!important;transform:none!important;animation:none!important;\n box-sizing:border-box!important;background:none!important;box-shadow:none!important;overflow:visible!important\n}\n.item_goal_customstyle .goal_bar_area,\n.item_goal_customstyle::before,.item_goal_customstyle::after{\n position:absolute!important;left:auto!important;right:2%!important;top:auto!important;\n width:18%!important;min-width:0!important;max-width:250px!important;\n margin:0!important;padding:0!important;box-sizing:border-box!important\n}\n.item_goal_customstyle .goal_bar_area{bottom:3%!important;height:49px!important;z-index:10!important}\n.item_goal_customstyle .goal_bar_area::before{\n content:\"도도 HP\"!important;position:absolute!important;display:block!important;\n left:0!important;right:0!important;top:0!important;bottom:auto!important;\n margin:0!important;padding:0!important;height:21px!important;background:none!important;\n font:900 16px/21px TmonMonsori,\"Malgun Gothic\",sans-serif!important;\n color:#ffb6ce!important;text-align:center!important;white-space:nowrap!important;\n text-shadow:-1.5px -1.5px #111,0 -1.5px #111,1.5px -1.5px #111,-1.5px 0 #111,1.5px 0 #111,-1.5px 1.5px #111,0 1.5px #111,1.5px 1.5px #111!important;\n z-index:20!important;transform:none!important;opacity:1!important;visibility:visible!important\n}\n.item_goal_customstyle .goal_bar_area .goal_bar{\n border:2px solid #111!important;border-radius:50px!important;overflow:hidden!important;\n background:linear-gradient(#ffffff90,transparent 55%,#ff699626),linear-gradient(90deg,#ff789f,#ffadc5,#ffd5e2)!important;\n box-shadow:inset 0 2px 2px #ffffff99,0 1px 3px #0005!important;z-index:2!important\n}\n.item_goal_customstyle .goal_bar .goal_inner{\n position:absolute!important;display:block!important;opacity:1!important;visibility:visible!important;\n left:auto!important;right:0!important;top:0!important;bottom:auto!important;height:100%!important;\n min-width:0!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;\n box-sizing:border-box!important;overflow:visible!important;box-shadow:none!important;\n background:linear-gradient(#fff,#ffedf3)!important;-webkit-mask-image:none!important;mask-image:none!important;z-index:3!important\n}\n.item_goal_customstyle .goal_bar .goal_inner::before{\n content:\"\"!important;position:absolute!important;display:block!important;left:-10.5px!important;top:0!important;\n width:10.5px!important;height:100%!important;background:radial-gradient(circle at left center,transparent 10px,#fff7fa 10.5px)!important\n}\n.item_goal_customstyle .goal_bar_area .goal_textin,.item_goal_customstyle .goal_bar_area .goal_textin *{\n font:700 12px/25px Arial,\"Malgun Gothic\",sans-serif!important;color:white!important;\n opacity:1!important;visibility:visible!important;letter-spacing:0!important;text-indent:0!important;text-align:center!important;\n white-space:nowrap!important;text-shadow:-1px 0 #222,1px 0 #222,0 -1px #222,0 1px #222!important;\n -webkit-text-stroke:0!important;transform:none!important;z-index:30!important;pointer-events:none!important\n}\n.item_goal_customstyle .goal_bar_area .goal_textin *{position:static!important;display:inline!important;float:none!important;margin:0!important;padding:0!important}\n.item_goal_customstyle .goal_bar .goal_textin,.item_goal_customstyle .goal_bar .goal_textin *{height:21px!important;line-height:21px!important}\n/* 게이지 상단에서 5px 띄운다. 카운터 두 상태의 배율은 같다. */\n.item_goal_customstyle::before,.item_goal_customstyle::after{\n content:\"\"!important;display:block!important;bottom:calc(3% + 54px)!important;\n height:auto!important;aspect-ratio:720/272!important;pointer-events:none!important;\n border:0!important;transform:none!important;visibility:visible!important;z-index:8!important\n}\n";
+const target=Date.parse("2027-01-01T00:00:00+09:00")
+const root="https://raw.githubusercontent.com/yunrang2/upload/master/dodo-2027-hp/";
+function svgClock(ms) {
+ // 그림으로 읽을 때도 자바스크립트 없이 움직이는 초 단위 숫자판
+ let svg='<svg xmlns="http://www.w3.org/2000/svg" width="720" height="272" viewBox="0 0 720 272"><style>text{font:900 72px Arial,sans-serif;text-anchor:middle;fill:white;stroke:white;stroke-width:2px}</style>';
+ for(const [i,unit,range] of [[0,86400,100],[1,3600,24],[2,60,60],[3,1,60]]){
+  const count=Math.min(range,Math.floor(Math.ceil(ms/1000)/unit)+1);
+  let end=(Math.ceil(ms/1000)/unit|0)%range;
+  let x=308+i*112;
+  svg+='<svg x="'+(x-50)+'" y="124" width="100" height="78" overflow="hidden"><g>';
+  if(count===1)svg+='<text x="50" y="65">00</text>';
+  else{
+   const rows=Array.from({length:count},(_,k)=>String((end-k+range)%range).padStart(2,'0'));
+   for(let k=0;k<count;k++)svg+='<text x="50" y="'+(65+78*k)+'">'+rows[k]+'</text>';
+   let delay=(unit-((ms/1000+1-.00001)%unit));
+   svg+='<animateTransform attributeName="transform" type="translate" values="'+rows.map((_,k)=>'0 '+(-78*k)).join(';')+'" calcMode="discrete" dur="'+count*unit+'s" begin="-'+Math.max(0,delay-.00001).toFixed(4)+'s" repeatCount="indefinite"/>';
+  }
+  svg+='</g></svg>'
+ }
+ return 'data:image/svg+xml,'+encodeURIComponent(svg+'</svg>')
+}
+function makeCss(ms,base,folder=root){
+ const clock=svgClock(ms);
+ return base+'\n.item_goal_customstyle::before{background:url("'+clock+'") center/100% 100% no-repeat,url("'+folder+'dodo0.webp") center/100% 100% no-repeat!important;animation:dodoOut '+ms+'ms steps(1,end) forwards!important}\n.item_goal_customstyle::after{background:transparent url("'+folder+'dodo1.webp") center/100% 100% no-repeat!important;animation:dodoIn '+ms+'ms steps(1,end) forwards!important}\n@keyframes dodoOut{from{opacity:1}to{opacity:0}}@keyframes dodoIn{from{opacity:0}to{opacity:1}}'
+}
+
+const el=id=>document.getElementById(id);
+const time=new Intl.DateTimeFormat('ko-KR',{hourCycle:'h23',hour:'2-digit',minute:'2-digit',second:'2-digit',timeZone:'Asia/Seoul'});
+let at=0,feedback='',mode='',serial=0;
+function show(ms){
+ // 테스트를 여러 번 눌러도 항상 처음부터 재생
+ serial++;
+ el('preview').textContent=makeCss(ms,base).replaceAll('dodoIn','dodoIn'+serial).replaceAll('dodoOut','dodoOut'+serial).replace('%3Csvg','%3Csvg%20id%3D%22clock'+serial+'%22');
+}
+function tick(){
+ const n=Date.now();el('now').textContent='한국 시간 '+time.format(n);
+ if(mode==='live'){
+ const s=Math.ceil((at-n)/1000);
+ el('status').textContent=feedback+(s>0?time.format(at)+'에 적용 버튼을 누르세요. '+s+'초 남음':s>=-1?'지금 적용하세요.':'적용 시각이 지났어요. 이미 적용했다면 그대로 두세요.');
+ }
+}
+async function prepare(real){
+ at=Math.ceil(Date.now()/1000)*1000+1000*Number(el('lead').value);
+ mode=real?'live':'test';
+ el('out').value=makeCss(real?Math.max(0,target-at):10000,base);
+ show(real?Math.max(0,target-Date.now()):10000);
+ feedback='';tick();
+ try{await navigator.clipboard.writeText(el('out').value);feedback='복사 완료 · '}
+ catch(e){el('code').open=true;el('out').focus();el('out').select();feedback='선택된 코드를 Ctrl+C로 복사하세요. '}
+ if(!real)el('status').textContent=feedback+'테스트 CSS는 적용한 순간부터 10초를 셉니다.';
+ tick();
+}
+el('out').value=makeCss(10000,base);el('out').onclick=()=>el('out').select();
+el('trial').onclick=()=>prepare(false);el('live').onclick=()=>prepare(true);
+show(Math.max(0,target-Date.now()));tick();setInterval(tick,100);
+</script></html>
