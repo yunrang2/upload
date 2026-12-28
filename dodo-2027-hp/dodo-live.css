@@ -1,0 +1,71 @@
+.item_goal_customstyle{
+ position:relative!important;display:block!important;width:100%!important;height:auto!important;
+ min-height:0!important;max-height:none!important;aspect-ratio:16/9!important;
+ margin:0!important;padding:0!important;border:0!important;box-sizing:border-box!important;
+ overflow:hidden!important;opacity:1!important;box-shadow:none!important;
+ background:transparent url("https://raw.githubusercontent.com/yunrang2/upload/master/도도님%20대기화면-사랑.webp") no-repeat left bottom!important;
+ background-size:73% auto!important
+}
+.item_goal_customstyle .goal_bar_area{
+ display:block!important;position:absolute!important;top:auto!important;left:auto!important;right:2%!important;bottom:3%!important;
+ width:18%!important;max-width:250px!important;min-width:0!important;height:25px!important;min-height:25px!important;max-height:25px!important;
+ margin:0!important;padding:0!important;box-sizing:border-box!important;overflow:visible!important;
+ opacity:1!important;visibility:visible!important;transform:none!important;z-index:20!important;
+ background:none!important;border:0!important;box-shadow:none!important;border-radius:0!important
+}
+.item_goal_customstyle .goal_bar_area *{background:none!important;box-shadow:none!important;border:0!important}
+.item_goal_customstyle .goal_circle_area,.item_goal_customstyle .goal_start,.item_goal_customstyle .goal_end,.item_goal_customstyle .goal_text,.item_goal_customstyle .goal_bar:after,.item_goal_customstyle:before,.item_goal_customstyle:after{display:none!important}
+.item_goal_customstyle .goal_bar_area .goal_box,.item_goal_customstyle .goal_bar_area .goal_bar,.item_goal_customstyle .goal_bar_area .goal_textin{
+ display:block!important;position:absolute!important;left:0!important;bottom:0!important;right:auto!important;top:auto!important;
+ width:100%!important;min-width:0!important;max-width:100%!important;height:25px!important;min-height:0!important;max-height:25px!important;
+ margin:0!important;padding:0!important;border:0!important;box-sizing:border-box!important;
+ transform:none!important;visibility:visible!important;opacity:1!important;box-shadow:none!important;background:none!important;
+ overflow:visible!important;animation:none!important
+}
+.item_goal_customstyle .goal_bar_area .goal_bar{background-color:#ffadc5!important;
+ background-image:linear-gradient(180deg,rgba(255,255,255,.60) 0%,rgba(255,255,255,.20) 35%,rgba(255,255,255,0) 52%,rgba(255,105,150,.13) 100%),
+ linear-gradient(90deg,#ff789f 0%,#ff96b5 25%,#ffadc5 50%,#ffc0d3 75%,#ffd5e2 100%)!important;
+ background-repeat:no-repeat!important;background-size:100% 100%!important;
+ border:2px solid #111!important;border-radius:50px!important;box-shadow:inset 0 2px 2px rgba(255,255,255,.60),0 1px 3px rgba(0,0,0,.30)!important;overflow:hidden!important;z-index:2!important}
+.item_goal_customstyle .goal_bar_area .goal_inner{
+ position:absolute!important;display:block!important;right:0!important;top:0!important;left:auto!important;
+ height:100%!important;min-width:0!important;max-width:100%!important;box-sizing:border-box!important;
+ margin:0!important;padding:0!important;border:0!important;border-radius:0!important;
+ background-color:#fff9fb!important;background-image:linear-gradient(180deg,#fff 0%,#fff9fb 50%,#ffedf3 100%)!important;overflow:visible!important;box-shadow:none!important;opacity:1!important;visibility:visible!important;
+ -webkit-mask-image:none!important;mask-image:none!important;z-index:3!important
+}
+.item_goal_customstyle .goal_bar_area .goal_bar .goal_inner:before{
+ content:""!important;position:absolute!important;display:block!important;left:-10.5px!important;top:0!important;
+ width:10.5px!important;height:100%!important;pointer-events:none!important;
+ background:radial-gradient(circle at left center,transparent 10px,#fff7fa 10.5px)!important
+}
+.item_goal_customstyle .goal_bar_area .goal_textin,.item_goal_customstyle .goal_bar_area .goal_textin *{
+ color:#fff!important;font:bold 12px/25px Arial,"Malgun Gothic",sans-serif!important;white-space:nowrap!important;
+ letter-spacing:0!important;text-align:center!important;text-indent:0!important;transform:none!important;
+ text-shadow:-1px 0 #222,1px 0 #222,0 -1px #222,0 1px #222!important;
+ opacity:1!important;visibility:visible!important;z-index:30!important;-webkit-text-stroke:0!important
+}
+.item_goal_customstyle .goal_bar_area .goal_textin *{position:static!important;display:inline!important;float:none!important;margin:0!important;padding:0!important}
+.item_goal_customstyle .goal_bar .goal_textin,.item_goal_customstyle .goal_bar .goal_textin *{height:21px!important;line-height:21px!important}
+.item_goal_customstyle .goal_bar_area:before{
+ content:"도도 HP"!important;display:block!important;position:absolute!important;
+ left:0!important;right:0!important;bottom:28px!important;top:auto!important;
+ width:auto!important;height:126px!important;max-height:none!important;max-width:none!important;
+ box-sizing:border-box!important;margin:0!important;padding:105px 0 0!important;
+ color:#ffb6ce!important;font:bold 16px/21px TmonMonsori,"Malgun Gothic",sans-serif!important;
+ text-align:center!important;white-space:nowrap!important;text-indent:0!important;
+ text-shadow:-2px 0 #111,2px 0 #111,0 -2px #111,0 2px #111,-1px -1px #111,1px 1px #111,1px -1px #111,-1px 1px #111!important;
+ transform:none!important;opacity:1!important;visibility:visible!important;z-index:50!important;
+ background-color:transparent!important;
+ background-image:url("https://raw.githubusercontent.com/yunrang2/upload/master/dodo-2027-hp/dodo0.webp");
+ background-size:100% auto!important;background-repeat:no-repeat!important;
+ background-position:center bottom 25px!important;pointer-events:none!important
+}
+.item_goal_customstyle .goal_bar_area:before{animation:dodoFinish 1s steps(1,end) var(--left) forwards!important}
+@keyframes dodoFinish{0%,100%{background-image:url("https://raw.githubusercontent.com/yunrang2/upload/master/dodo-2027-hp/dodo1.webp")}}
+.item_goal_customstyle .goal_bar_area:after{content:""!important;position:absolute!important;display:block!important;left:0!important;right:0!important;top:auto!important;bottom:53px!important;width:100%!important;height:0!important;min-height:0!important;max-height:none!important;box-sizing:content-box!important;padding:10.83333333% 0 0!important;margin:0 0 9.72222222%!important;transform:none!important;border:none!important;box-shadow:none!important;pointer-events:none!important;z-index:55!important;visibility:visible!important;background-color:transparent!important;background-image:url("https://raw.githubusercontent.com/yunrang2/upload/master/dodo-2027-hp/numbers60.png"),url("https://raw.githubusercontent.com/yunrang2/upload/master/dodo-2027-hp/numbers60.png"),url("https://raw.githubusercontent.com/yunrang2/upload/master/dodo-2027-hp/numbers60.png"),url("https://raw.githubusercontent.com/yunrang2/upload/master/dodo-2027-hp/numbers60.png")!important;background-size:13.888888889% 6000%!important;background-repeat:no-repeat!important;background-position:41.612903% var(--dd,0%),59.677419% var(--hh,0%),77.741935% var(--mm,0%),95.806452% var(--ss,0%)!important;animation:dododd 864000s steps(1,end) var(--startdd) infinite,dodohh 86400s steps(1,end) var(--starthh) infinite,dodomm 3600s steps(1,end) var(--startmm) infinite,dodoss 60s steps(1,end) var(--startss) infinite,dodoStop 1s steps(1,end) var(--left) forwards!important}
+@keyframes dodoStop{0%,100%{opacity:0}}
+@keyframes dododd{0%{--dd:15.2542373%}10%{--dd:13.559322%}20%{--dd:11.8644068%}30%{--dd:10.1694915%}40%{--dd:8.4745763%}50%{--dd:6.779661%}60%{--dd:5.0847458%}70%{--dd:3.3898305%}80%{--dd:1.6949153%}90%{--dd:0%}100%{--dd:0%}}
+@keyframes dodohh{0%{--hh:38.9830508%}4.16666667%{--hh:37.2881356%}8.33333333%{--hh:35.5932203%}12.5%{--hh:33.8983051%}16.66666667%{--hh:32.2033898%}20.83333333%{--hh:30.5084746%}25%{--hh:28.8135593%}29.16666667%{--hh:27.1186441%}33.33333333%{--hh:25.4237288%}37.5%{--hh:23.7288136%}41.66666667%{--hh:22.0338983%}45.83333333%{--hh:20.3389831%}50%{--hh:18.6440678%}54.16666667%{--hh:16.9491525%}58.33333333%{--hh:15.2542373%}62.5%{--hh:13.559322%}66.66666667%{--hh:11.8644068%}70.83333333%{--hh:10.1694915%}75%{--hh:8.4745763%}79.16666667%{--hh:6.779661%}83.33333333%{--hh:5.0847458%}87.5%{--hh:3.3898305%}91.66666667%{--hh:1.6949153%}95.83333333%{--hh:0%}100%{--hh:0%}}
+@keyframes dodomm{0%{--mm:100%}1.66666667%{--mm:98.3050847%}3.33333333%{--mm:96.6101695%}5%{--mm:94.9152542%}6.66666667%{--mm:93.220339%}8.33333333%{--mm:91.5254237%}10%{--mm:89.8305085%}11.66666667%{--mm:88.1355932%}13.33333333%{--mm:86.440678%}15%{--mm:84.7457627%}16.66666667%{--mm:83.0508475%}18.33333333%{--mm:81.3559322%}20%{--mm:79.6610169%}21.66666667%{--mm:77.9661017%}23.33333333%{--mm:76.2711864%}25%{--mm:74.5762712%}26.66666667%{--mm:72.8813559%}28.33333333%{--mm:71.1864407%}30%{--mm:69.4915254%}31.66666667%{--mm:67.7966102%}33.33333333%{--mm:66.1016949%}35%{--mm:64.4067797%}36.66666667%{--mm:62.7118644%}38.33333333%{--mm:61.0169492%}40%{--mm:59.3220339%}41.66666667%{--mm:57.6271186%}43.33333333%{--mm:55.9322034%}45%{--mm:54.2372881%}46.66666667%{--mm:52.5423729%}48.33333333%{--mm:50.8474576%}50%{--mm:49.1525424%}51.66666667%{--mm:47.4576271%}53.33333333%{--mm:45.7627119%}55%{--mm:44.0677966%}56.66666667%{--mm:42.3728814%}58.33333333%{--mm:40.6779661%}60%{--mm:38.9830508%}61.66666667%{--mm:37.2881356%}63.33333333%{--mm:35.5932203%}65%{--mm:33.8983051%}66.66666667%{--mm:32.2033898%}68.33333333%{--mm:30.5084746%}70%{--mm:28.8135593%}71.66666667%{--mm:27.1186441%}73.33333333%{--mm:25.4237288%}75%{--mm:23.7288136%}76.66666667%{--mm:22.0338983%}78.33333333%{--mm:20.3389831%}80%{--mm:18.6440678%}81.66666667%{--mm:16.9491525%}83.33333333%{--mm:15.2542373%}85%{--mm:13.559322%}86.66666667%{--mm:11.8644068%}88.33333333%{--mm:10.1694915%}90%{--mm:8.4745763%}91.66666667%{--mm:6.779661%}93.33333333%{--mm:5.0847458%}95%{--mm:3.3898305%}96.66666667%{--mm:1.6949153%}98.33333333%{--mm:0%}100%{--mm:0%}}
+@keyframes dodoss{0%{--ss:100%}1.66666667%{--ss:98.3050847%}3.33333333%{--ss:96.6101695%}5%{--ss:94.9152542%}6.66666667%{--ss:93.220339%}8.33333333%{--ss:91.5254237%}10%{--ss:89.8305085%}11.66666667%{--ss:88.1355932%}13.33333333%{--ss:86.440678%}15%{--ss:84.7457627%}16.66666667%{--ss:83.0508475%}18.33333333%{--ss:81.3559322%}20%{--ss:79.6610169%}21.66666667%{--ss:77.9661017%}23.33333333%{--ss:76.2711864%}25%{--ss:74.5762712%}26.66666667%{--ss:72.8813559%}28.33333333%{--ss:71.1864407%}30%{--ss:69.4915254%}31.66666667%{--ss:67.7966102%}33.33333333%{--ss:66.1016949%}35%{--ss:64.4067797%}36.66666667%{--ss:62.7118644%}38.33333333%{--ss:61.0169492%}40%{--ss:59.3220339%}41.66666667%{--ss:57.6271186%}43.33333333%{--ss:55.9322034%}45%{--ss:54.2372881%}46.66666667%{--ss:52.5423729%}48.33333333%{--ss:50.8474576%}50%{--ss:49.1525424%}51.66666667%{--ss:47.4576271%}53.33333333%{--ss:45.7627119%}55%{--ss:44.0677966%}56.66666667%{--ss:42.3728814%}58.33333333%{--ss:40.6779661%}60%{--ss:38.9830508%}61.66666667%{--ss:37.2881356%}63.33333333%{--ss:35.5932203%}65%{--ss:33.8983051%}66.66666667%{--ss:32.2033898%}68.33333333%{--ss:30.5084746%}70%{--ss:28.8135593%}71.66666667%{--ss:27.1186441%}73.33333333%{--ss:25.4237288%}75%{--ss:23.7288136%}76.66666667%{--ss:22.0338983%}78.33333333%{--ss:20.3389831%}80%{--ss:18.6440678%}81.66666667%{--ss:16.9491525%}83.33333333%{--ss:15.2542373%}85%{--ss:13.559322%}86.66666667%{--ss:11.8644068%}88.33333333%{--ss:10.1694915%}90%{--ss:8.4745763%}91.66666667%{--ss:6.779661%}93.33333333%{--ss:5.0847458%}95%{--ss:3.3898305%}96.66666667%{--ss:1.6949153%}98.33333333%{--ss:0%}100%{--ss:0%}}
